@@ -1,0 +1,57 @@
+{
+  "domain": "corp.example.test",
+  "policy": {
+    "min_password_length": 8,
+    "lockout_threshold": 0,
+    "reversible_encryption": false
+  },
+  "users": [
+    {
+      "name": "alice",
+      "enabled": true,
+      "privileged": true,
+      "password_never_expires": true,
+      "last_logon": "2026-12-12"
+    },
+    {
+      "name": "svc-app",
+      "enabled": true,
+      "privileged": false,
+      "password_never_expires": true,
+      "last_logon": "2026-12-15"
+    },
+    {
+      "name": "bob",
+      "enabled": true,
+      "privileged": false,
+      "password_never_expires": false,
+      "last_logon": "2026-06-10"
+    },
+    {
+      "name": "retired",
+      "enabled": false,
+      "privileged": false,
+      "password_never_expires": true,
+      "last_logon": "2025-01-02"
+    },
+    {
+      "name": "new-hire",
+      "enabled": true,
+      "privileged": false,
+      "password_never_expires": false,
+      "last_logon": null
+    }
+  ],
+  "computers": [
+    {
+      "name": "DC01",
+      "enabled": true,
+      "os": "Windows Server (lab)"
+    },
+    {
+      "name": "WS01",
+      "enabled": true,
+      "os": "Windows (lab)"
+    }
+  ]
+}

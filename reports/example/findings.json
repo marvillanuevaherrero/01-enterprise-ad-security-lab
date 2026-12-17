@@ -1,0 +1,68 @@
+{
+  "domain": "corp.example.test",
+  "as_of": "2026-12-17",
+  "summary": {
+    "HIGH": 2,
+    "MEDIUM": 3,
+    "LOW": 0,
+    "INFO": 2
+  },
+  "findings": [
+    {
+      "id": "AD-02:corp.example.test",
+      "rule": "AD-02",
+      "severity": "HIGH",
+      "asset": "corp.example.test",
+      "evidence": "Lockout threshold = 0 (disabled)",
+      "remediation": "Design and test appropriate lockout/rate limiting and monitor authentication failures."
+    },
+    {
+      "id": "AD-04:alice",
+      "rule": "AD-04",
+      "severity": "HIGH",
+      "asset": "alice",
+      "evidence": "Enabled; password configured not to expire; privileged",
+      "remediation": "Review account type and exception; prefer managed service identities where appropriate."
+    },
+    {
+      "id": "AD-01:corp.example.test",
+      "rule": "AD-01",
+      "severity": "MEDIUM",
+      "asset": "corp.example.test",
+      "evidence": "Minimum length = 8",
+      "remediation": "Review password length with the identity team; apply and test the agreed policy."
+    },
+    {
+      "id": "AD-04:svc-app",
+      "rule": "AD-04",
+      "severity": "MEDIUM",
+      "asset": "svc-app",
+      "evidence": "Enabled; password configured not to expire",
+      "remediation": "Review account type and exception; prefer managed service identities where appropriate."
+    },
+    {
+      "id": "AD-06:bob",
+      "rule": "AD-06",
+      "severity": "MEDIUM",
+      "asset": "bob",
+      "evidence": "Last recorded logon 190 days ago",
+      "remediation": "Confirm ownership and disable or remove access only after approval."
+    },
+    {
+      "id": "AD-05:alice",
+      "rule": "AD-05",
+      "severity": "INFO",
+      "asset": "alice",
+      "evidence": "Enabled member of selected privileged groups",
+      "remediation": "Confirm business need, separation of duties and monitoring."
+    },
+    {
+      "id": "AD-07:new-hire",
+      "rule": "AD-07",
+      "severity": "INFO",
+      "asset": "new-hire",
+      "evidence": "No recorded last logon",
+      "remediation": "Verify onboarding status and data completeness."
+    }
+  ]
+}
