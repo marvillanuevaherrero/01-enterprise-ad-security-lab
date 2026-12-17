@@ -1,5 +1,7 @@
 # Enterprise Active Directory Security Lab
 
+[![Lab validation](https://github.com/marvillanuevaherrero/01-enterprise-ad-security-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/marvillanuevaherrero/01-enterprise-ad-security-lab/actions/workflows/ci.yml)
+
 A read-only Active Directory posture assessment pipeline: collect a domain snapshot, validate identity controls, prioritize findings, and produce a remediation-oriented report.
 
 **Author:** Mar Villanueva Herrero · Cybersecurity engineering portfolio
@@ -62,9 +64,6 @@ No live domain is provided or contacted. The PowerShell collector requires RSAT 
 
 The tracked sample artifacts can be regenerated using the commands above. Keep any real evidence out of public Git history. Do not publish identifying logs, credentials or customer information. The tests verify the implemented behavior, not an external environment.
 
-## Suggested GitHub topics
-
-active-directory, identity-security, powershell, security-audit
 
 ## License
 
